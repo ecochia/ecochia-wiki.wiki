@@ -52,3 +52,6 @@ chia plots create -c xch1ryuvwft4zwpjevksmlp264l9dv65hee5jrqh2arg8n43quhxspws22y
 
 8.Перейдите на https://ecochia.io для присоединения к сообществу 14 тысяч человек, консоли фермы и chia explorer'a
 9. Скачайте Android приложение для получения уведолений о доходах и курсе XCH - https://download.ecochia.io/app.
+
+---
+_[ecochia.io](https://ecochia.io)_
