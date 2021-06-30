@@ -1,8 +1,8 @@
-# Убедитесь, что все предыдущие chia daemons остановлены
-# Вы можете сделать это с помощью команды:
-# ps aux | grep chia
+### Убедитесь, что все предыдущие chia daemons остановлены
+### Вы можете сделать это с помощью команды:
+ps aux | grep chia
 
-# Загрузите новый исходный код Chia Node и установите его
+### Загрузите новый исходный код Chia Node и установите его
 git clone https://github.com/Chia-Network/chia-blockchain.git -b pools.testnet9 --recurse-submodules
 cd chia-blockchain
 sh install.sh
