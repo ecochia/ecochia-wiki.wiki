@@ -50,5 +50,16 @@ chia plots create -c xch1ryuvwft4zwpjevksmlp264l9dv65hee5jrqh2arg8n43quhxspws22y
 
 # Go to https://ecochia.io for community links, console and explorer
 ```
+
+
+## Install & Run GUI
+``` bash
+# install GUI 
+sh install-gui.sh
+
+# run GUI 
+cd chia-blockchain-gui
+npm run electron &
+```
 ---
 [ecochia.io](https://ecochia.io)
