@@ -6,7 +6,7 @@ The instruction has been tested on Windows.
 
 **1. Update Chia client**
 
-You can download the updated client (beta) from the link: [https://github.com/ecochia/ecochia-wiki/releases/tag/1.1.784 ](https://github.com/ecochia/ecochia-wiki/releases/ tag / 1.1.784)
+You can download the updated client (beta) from the link: [https://github.com/ecochia/ecochia-wiki/releases/tag/1.1.784 ](https://github.com/ecochia/ecochia-wiki/releases/tag/1.1.784)
 
 **2. In the Pool tab, create a PlotNFT**
 
