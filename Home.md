@@ -1,6 +1,12 @@
 
 # Connection Guides 
 
+## Windows
+
+- [CIS (СНГ)](https://github.com/ecochia/ecochia-wiki/wiki/CIS-Connection-Guide-%5BWindows%5D)
+
+## Linux, CentOS, MacOS (Intel)
+
 - [Europe, Asia, North America, Latin America](https://github.com/ecochia/ecochia-wiki/wiki/Connection-Guide)
 - [CIS (СНГ)](https://github.com/ecochia/ecochia-wiki/wiki/CIS-Connection-Guide)
 
