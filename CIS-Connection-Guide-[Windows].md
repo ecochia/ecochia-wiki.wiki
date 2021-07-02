@@ -22,10 +22,10 @@ https://cis.ecochia.io
 
 **3. Создайте portable плоты**
 
-При создании необходимо выбрать только что добавленный PlotPFT
+При создании необходимо выбрать только что добавленный PlotNFT
 
 ![Portable plots](https://lh3.googleusercontent.com/7uaa68XhQ40gfGzg8cvlqnqp67yX5JiPy9fy4kwfdBNeG4y58r1UUiz3HXb-lSzgGDq1kvC8CDN8iSoXSuRH=w2550-h1640)
 
-**4. После создания плотов вы можете зайти в личный кабинетна сайте [EcoChia.io](https://ecochia.io) по кнопке Connect.**
+**4. После создания плотов вы можете зайти в личный кабинетна на сайте [EcoChia.io](https://ecochia.io) по кнопке Connect.**
 
 **5. Для отслеживания доходов и цены XCH скачайте наше мобильные приложение - [download.ecochia.io](download.ecochia.io) (пока доступно только на Android)**
