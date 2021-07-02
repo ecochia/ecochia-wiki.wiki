@@ -12,32 +12,32 @@ You can download the updated client (beta) from the link: [https://github.com/ec
 
 When creating, enter the URL of the closest EcoChia.io pool server to you.
 
-### CIS
+**CIS**
 ```sh
 https://cis.ecochia.io
 ```
 
-### North America
+**North America**
 ```sh
 https://northamerica.ecochia.io
 ```
 
-### Latin America
+**Latin America**
 ```sh
 https://latam.ecochia.io
 ```
 
-### Europe
+**Europe**
 ```sh
 https://europe.ecochia.io
 ```
 
-### Asia
+**Asia**
 ```sh
 https://asia.ecochia.io
 ```
 
-![*Photo Instruction of creating PlotNFT*](https://lh5.googleusercontent.com/v6pbTyhEauOCrs6R80N0TvlY9II1tLAsU7uKqg-Wfu2RHpZHIw3ZjRlsNJ1lurkO8ZLdCpXMZWYodc8KEluC=w2550-h1640)
+![*Photo Instruction of creating PlotNFT*](https://lh3.googleusercontent.com/1iHd53QJ1IrXDpJiCcY6Le8JTlQCdT7rho3B3F0jLa4MabuJ52I-ajt5a0FjiuGUbwlZ5lKXwNXv1tXSkPJt=w1454-h1640)
 
 ![*Photo Instruction of Server Address Selection*](https://lh4.googleusercontent.com/da11VYjuBf7X84olO9H-mnzaP1zYI3jYMVDnwo1he19oESA-7hPOjZVtXub0OrR9HsFt67Go06as6nZvl0xd=w2550-h1640)
 
@@ -49,4 +49,4 @@ When creating, you must select the newly added PlotNFT
 
 **4. After creating plots, you can go to the dashboard on the [EcoChia.io](https://ecochia.io) website by clicking the Connect button**
 
-**5. To track income and XCH price, download our mobile app - [download.ecochia.io] (download.ecochia.io) (currently only available on Android)**
+**5. To track income and XCH price, download our mobile app - [download.ecochia.io](download.ecochia.io) (currently only available on Android)**
