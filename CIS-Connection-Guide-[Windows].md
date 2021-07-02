@@ -4,10 +4,11 @@
 
 ## Инструкция
 
-1. Обновите клиент Chia
+**1. Обновите клиент Chia**
+
 Скачать обновленный клиент (бета) можно по ссылке: [https://github.com/ecochia/ecochia-wiki/releases/tag/1.1.784](https://github.com/ecochia/ecochia-wiki/releases/tag/1.1.784)
 
-2. Во вкладке Pool создайте PlotNFT.
+**2. Во вкладке Pool создайте PlotNFT.**
 
 При создании укажите адрес ближайшего для вас сервера пула EcoChia.io. Для СНГ это:
 
@@ -19,12 +20,12 @@ https://cis.ecochia.io
 
 ![New PlotNFT](https://lh6.googleusercontent.com/H4zrSh5EON2Y7Aw0xEW6zoqEQnAzYyadznkrwWAolBwIguG3iuOwMYEEFHImchyO4tLem9wm-ao0Bgs5mufP=w2550-h1640)
 
-3. Создайте portable плоты
+**3. Создайте portable плоты**
 
 При создании необходимо выбрать только что добавленный PlotPFT
 
 ![Portable plots](https://lh3.googleusercontent.com/7uaa68XhQ40gfGzg8cvlqnqp67yX5JiPy9fy4kwfdBNeG4y58r1UUiz3HXb-lSzgGDq1kvC8CDN8iSoXSuRH=w2550-h1640)
 
-4. После создания плотов вы можете зайти в личный кабинетна сайте [EcoChia.io](https://ecochia.io) по кнопке Connect.
+**4. После создания плотов вы можете зайти в личный кабинетна сайте [EcoChia.io](https://ecochia.io) по кнопке Connect.**
 
-5. Для отслеживания доходов и цены XCH скачайте наше мобильные приложение - [download.ecochia.io](download.ecochia.io) (пока доступно только на Android)
+**5. Для отслеживания доходов и цены XCH скачайте наше мобильные приложение - [download.ecochia.io](download.ecochia.io) (пока доступно только на Android)**
