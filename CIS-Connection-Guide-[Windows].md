@@ -14,9 +14,11 @@
 
 Для СНГ это
 
-```https://cis.ecochia.io```
+``` sh
+https://cis.ecochia.io
+```
 
-![New PlotNFT](https://i.ibb.co/ZcG1z7)
+![New PlotNFT](blob:https://pasteboard.co/a5254775-034d-412a-8146-a3534101f9a9)
 
 ![New PlotNFT](https://i.ibb.co/R47nLtZ)
 
