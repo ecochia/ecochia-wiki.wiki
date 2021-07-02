@@ -14,17 +14,17 @@
 
 Для СНГ это
 
-`https://cis.ecochia.io`
+```https://cis.ecochia.io```
 
-![New PlotNFT](https://ibb.co/kq562v7)
+![New PlotNFT](https://i.ibb.co/ZcG1z7)
 
-![New PlotNFT](https://ibb.co/R47nLtZ)
+![New PlotNFT](https://i.ibb.co/R47nLtZ)
 
 3. Создайте portable плоты
 
 При создании необходимо выбрать только что добавленный PlotPFT
 
-![Portable plots](https://ibb.co/6XRdc2b)
+![Portable plots](https://i.ibb.co/6XRdc2b)
 
 4. После создания плотов вы можете зайти в личный кабинетна сайте [EcoChia.io](https://ecochia.io) по кнопке Connect.
 
