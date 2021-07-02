@@ -1,8 +1,8 @@
-#How to connect to Ecochia Pool
+# How to connect to Ecochia Pool
 
 The instruction has been tested on Windows.
 
-##Instruction
+## Instruction
 
 **1. Update Chia client**
 
@@ -12,27 +12,27 @@ You can download the updated client (beta) from the link: [https://github.com/ec
 
 When creating, enter the URL of the closest EcoChia.io pool server to you.
 
-###CIS
+### CIS
 ```sh
 https://cis.ecochia.io
 ```
 
-###North America
+### North America
 ```sh
 https://northamerica.ecochia.io
 ```
 
-###Latin America
+### Latin America
 ```sh
 https://latam.ecochia.io
 ```
 
-###Europe
+### Europe
 ```sh
 https://europe.ecochia.io
 ```
 
-###Asia
+### Asia
 ```sh
 https://asia.ecochia.io
 ```
