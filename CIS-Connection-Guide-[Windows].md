@@ -16,7 +16,7 @@
 https://cis.ecochia.io
 ```
 
-![New PlotNFT](https://drive.google.com/file/d/1f2GI0uLTg2TwpHHXMMQu2lWsQwfM-q-6/view)
+![New PlotNFT](https://lh4.googleusercontent.com/GvWhCcrnFitVHR4kIynnrs8Q2dST3AtWGiTcn-nTCP8WL2D86akJYW4cUWNN8ZE8zyHlpz7gBxf2YvfDCJNN=w2550-h1640)
 
 ![New PlotNFT](https://i.ibb.co/R47nLtZ)
 
