@@ -10,15 +10,13 @@
 
 2. Во вкладке Pool создайте PlotNFT.
 
-При создании укажите адрес ближайшего для вас сервера пула EcoChia.io
-
-Для СНГ это
+При создании укажите адрес ближайшего для вас сервера пула EcoChia.io. Для СНГ это:
 
 ``` sh
 https://cis.ecochia.io
 ```
 
-![New PlotNFT](blob:https://pasteboard.co/a5254775-034d-412a-8146-a3534101f9a9)
+![New PlotNFT](https://pasteboard.co/a5254775-034d-412a-8146-a3534101f9a9)
 
 ![New PlotNFT](https://i.ibb.co/R47nLtZ)
 
