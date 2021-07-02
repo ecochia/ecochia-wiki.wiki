@@ -5,7 +5,6 @@
 ## Инструкция
 
 1. Обновите клиент Chia
-
 Скачать обновленный клиент (бета) можно по ссылке: [https://github.com/ecochia/ecochia-wiki/releases/tag/1.1.784](https://github.com/ecochia/ecochia-wiki/releases/tag/1.1.784)
 
 2. Во вкладке Pool создайте PlotNFT.
