@@ -50,8 +50,19 @@ chia plotnft create -u https://cis.ecochia.io -s pool
 chia plots create -c xch1ryuvwft4zwpjevksmlp264l9dv65hee5jrqh2arg8n43quhxspws22yhxm .... < тут ваши параметры, как вы плотили через CLI >
 ```
 
-8.Перейдите на https://ecochia.io для присоединения к сообществу 14 тысяч человек, консоли фермы и chia explorer'a
+8. Перейдите на https://ecochia.io для присоединения к сообществу 14 тысяч человек, консоли фермы и chia explorer'a
 9. Скачайте Android приложение для получения уведолений о доходах и курсе XCH - https://download.ecochia.io/app.
+
+## Установить GUI
+
+``` bash
+# install GUI 
+sh install-gui.sh
+
+# run GUI 
+cd chia-blockchain-gui
+npm run electron &
+``` 
 
 ---
 _[ecochia.io](https://ecochia.io)_
