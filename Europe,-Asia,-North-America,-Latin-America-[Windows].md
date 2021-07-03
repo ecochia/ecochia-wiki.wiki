@@ -37,7 +37,7 @@ https://europe.ecochia.io
 https://asia.ecochia.io
 ```
 
-![*Photo Instruction of creating PlotNFT*](https://user-images.githubusercontent.com/55061526/124346028-28985e00-dbe5-11eb-9c15-643399dfb291.png)
+![*Photo Instruction of creating PlotNFT*](https://user-images.githubusercontent.com/55061526/124346088-85941400-dbe5-11eb-947e-bcec4b6e32c2.png)
 
 ![*Photo Instruction of Server Address Selection*](https://user-images.githubusercontent.com/55061526/124346023-246c4080-dbe5-11eb-8738-49274feb596b.png)
 
