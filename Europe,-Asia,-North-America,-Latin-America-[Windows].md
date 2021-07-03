@@ -49,4 +49,10 @@ When creating, you must select the newly added PlotNFT
 
 **4. After creating plots, you can go to the dashboard on the [EcoChia.io](https://ecochia.io) website by clicking the Connect button**
 
+- Go to Pool section in GUI
+- Copy Launcher ID
+- Paste it on the website
+
+![Instruction how to login to dashboard](https://user-images.githubusercontent.com/55061526/124357043-1be62b00-dc22-11eb-87eb-7b698edb798d.png)
+
 **5. To track income and XCH price, download our mobile app - [download.ecochia.io](download.ecochia.io) (currently only available on Android)**
