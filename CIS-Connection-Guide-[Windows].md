@@ -28,4 +28,8 @@ https://cis.ecochia.io
 
 **4. После создания плотов вы можете зайти в личный кабинетна на сайте [EcoChia.io](https://ecochia.io) по кнопке Connect.**
 
+Для этого зайдите в GUI во вкладку Pool, скопируйте свой Launcher Id и вставьте его на сайте в соответсвующее поле.
+
+![Фото инструкция авторизации в консоли Ecochia.io](https://user-images.githubusercontent.com/55061526/124356895-59968400-dc21-11eb-99b6-9fe2b2f9baef.png)
+
 **5. Для отслеживания доходов и цены XCH скачайте наше мобильные приложение - [download.ecochia.io](download.ecochia.io) (пока доступно только на Android)**
