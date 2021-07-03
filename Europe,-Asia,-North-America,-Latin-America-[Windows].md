@@ -37,15 +37,15 @@ https://europe.ecochia.io
 https://asia.ecochia.io
 ```
 
-![*Photo Instruction of creating PlotNFT*](https://lh3.googleusercontent.com/1iHd53QJ1IrXDpJiCcY6Le8JTlQCdT7rho3B3F0jLa4MabuJ52I-ajt5a0FjiuGUbwlZ5lKXwNXv1tXSkPJt=w1454-h1640)
+![*Photo Instruction of creating PlotNFT*](https://user-images.githubusercontent.com/55061526/124346028-28985e00-dbe5-11eb-9c15-643399dfb291.png)
 
-![*Photo Instruction of Server Address Selection*](https://lh4.googleusercontent.com/da11VYjuBf7X84olO9H-mnzaP1zYI3jYMVDnwo1he19oESA-7hPOjZVtXub0OrR9HsFt67Go06as6nZvl0xd=w2550-h1640)
+![*Photo Instruction of Server Address Selection*](https://user-images.githubusercontent.com/55061526/124346023-246c4080-dbe5-11eb-8738-49274feb596b.png)
 
 **3. Create portable plots**
 
 When creating, you must select the newly added PlotNFT
 
-![*Photo Instruction of Portable plots creation*](https://lh5.googleusercontent.com/F9DJhph3nmrsRUwVxXlItLJN_A1E1Gu49RAYLeGBVfHHsUDSSlhfEkBRmbdqbioMWlN4xMPFYcqv71mu9ZWS=w2550-h1640)
+![*Photo Instruction of Portable plots creation*](https://user-images.githubusercontent.com/55061526/124346027-26360400-dbe5-11eb-834b-69b2ad93ae69.png)
 
 **4. After creating plots, you can go to the dashboard on the [EcoChia.io](https://ecochia.io) website by clicking the Connect button**
 
