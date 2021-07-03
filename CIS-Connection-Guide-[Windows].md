@@ -16,15 +16,15 @@
 https://cis.ecochia.io
 ```
 
-![*Фото инструкция создания PlotNFT*](https://lh4.googleusercontent.com/GvWhCcrnFitVHR4kIynnrs8Q2dST3AtWGiTcn-nTCP8WL2D86akJYW4cUWNN8ZE8zyHlpz7gBxf2YvfDCJNN=w2550-h1640)
+![*Фото инструкция создания PlotNFT*](https://user-images.githubusercontent.com/55061526/124346028-28985e00-dbe5-11eb-9c15-643399dfb291.png)
 
-![*Фото инструкция выбора адреса сервера*](https://lh6.googleusercontent.com/H4zrSh5EON2Y7Aw0xEW6zoqEQnAzYyadznkrwWAolBwIguG3iuOwMYEEFHImchyO4tLem9wm-ao0Bgs5mufP=w2550-h1640)
+![*Фото инструкция выбора адреса сервера*](https://user-images.githubusercontent.com/55061526/124346031-2afab800-dbe5-11eb-9cf3-ac0f93d1420f.png)
 
 **3. Создайте portable плоты**
 
 При создании необходимо выбрать только что добавленный PlotNFT
 
-![*Фото инструкция создания Portable плотов*](https://lh3.googleusercontent.com/7uaa68XhQ40gfGzg8cvlqnqp67yX5JiPy9fy4kwfdBNeG4y58r1UUiz3HXb-lSzgGDq1kvC8CDN8iSoXSuRH=w2550-h1640)
+![*Фото инструкция создания Portable плотов*](https://user-images.githubusercontent.com/55061526/124346030-29c98b00-dbe5-11eb-9b46-3f0cca1ed178.png)
 
 **4. После создания плотов вы можете зайти в личный кабинетна на сайте [EcoChia.io](https://ecochia.io) по кнопке Connect.**
 
