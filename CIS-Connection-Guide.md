@@ -10,7 +10,7 @@
 ps aux | grep chia
 ```
 
-2. Загрузите новый исходный код Chia Node и установите его
+2. Загрузите новый исходный код Chia Node и установите его.
 ``` sh
 git clone https://github.com/Chia-Network/chia-blockchain.git -b pools.testnet9 --recurse-submodules
 cd chia-blockchain
@@ -18,14 +18,14 @@ sh install.sh
 . ./activate
 ```
 
-3. Переключите на Mainnet 
+3. Переключитесь на Mainnet.
 ``` sh
 export CHIA_ROOT=~/.chia/mainnet
 chia init
 chia configure --testnet false
 ```
 
-4. Запустите ноду и дождитесь синхронизации. Если вы запускаете mainnet в первый раз, это может занять некоторое время
+4. Запустите ноду и дождитесь синхронизации. Если вы запускаете mainnet в первый раз, это может занять некоторое время.
 ``` sh
 chia start farmer -r
 ```
@@ -44,14 +44,18 @@ chia keys show
 chia plotnft create -u https://cis.ecochia.io -s pool
 ```
 
-7. Теперь вы можете создавать новые плоты и прикрепите их к нашему пулу. Укажите наш Pool Contact Address параметром -c при создании плотов через CLI. 
-
+7. Проверьте ваш `plotnft` и найдите `pool contract address`
 ``` sh
-chia plots create -c xch1ryuvwft4zwpjevksmlp264l9dv65hee5jrqh2arg8n43quhxspws22yhxm .... < тут ваши параметры, как вы плотили через CLI >
+chia plotnft show
 ```
 
-8. Перейдите на https://ecochia.io для присоединения к сообществу 14 тысяч человек, консоли фермы и chia explorer'a
-9. Скачайте Android приложение для получения уведолений о доходах и курсе XCH - https://download.ecochia.io/app.
+8. Создайте плоты, как и раньше, но теперь добавьте опцию -c
+``` sh
+chia plots create -c <pool_contract_address> .... < тут ваши параметры, как вы плотили через CLI >
+```
+
+9. Перейдите на https://ecochia.io для присоединения к сообществу 14 тысяч человек, консоли фермы и chia explorer'a
+10. Скачайте Android приложение для получения уведомлений о доходах и курсе XCH - https://download.ecochia.io/app.
 
 ## Установить GUI
 
