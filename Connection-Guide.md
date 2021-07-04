@@ -44,9 +44,11 @@ chia start farmer -r
 # https://cis.ecochia.io
 chia plotnft create -u https://europe.ecochia.io -s pool
 
-# Wait for 2 minutes and now you can create new plots 
-# And attach them to the pool (using `-c` arg to specify our Pool Contract Address) 
-chia plots create -c xch1ryuvwft4zwpjevksmlp264l9dv65hee5jrqh2arg8n43quhxspws22yhxm ...... <YOUR CLI PLOTING ARGS HERE>
+# check your plotnft: 
+chia plotnft show 
+# and look for the (pool contract address for plotting) address
+# create plots as usual but now with extra option -c
+chia plots create -c <pool_contract_address> ...... <YOUR CLI PLOTING ARGS HERE>
 
 # Go to https://ecochia.io for community links, console and explorer
 ```
