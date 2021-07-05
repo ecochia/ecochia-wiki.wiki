@@ -17,7 +17,7 @@ You can find additional information at the plotter repo: https://github.com/madM
 ## Create a user for plotting (Optional)
 If you haven't already, create a user for your plotting needs, we strongly recommend creating a fresh user for tools that have to do with your crypto projects. We will create a user identified by 'plotter'. If your machine is reachable by an public IP, you might want to block this user from directly logging in.
 
-`` bash
+``` bash 
 sudo adduser plotter $ sudo usermod -L plotter    
 ```
 
