@@ -42,7 +42,7 @@ cd chia-blockchain-gui
 npm run electron &
 ``` 
 
-# Создать Portable Plots, Plotnft и подключиться к пулу через CLi
+# Создать Portable Plots, Plotnft и подключиться к пулу [CLI]
 
 ## 5. Plotnft
 
