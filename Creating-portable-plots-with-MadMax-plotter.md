@@ -1,5 +1,5 @@
 # What is it?
-`madMAx43v3r`'s chia plotter is widely known for its superior plotting speed when compared to the chia client built-in plotting engine. There is a newer version that supports portable plots - that's the plot type you need to create if you want to jump into a pool like http://ecochia.io
+`madMAx43v3r`'s chia plotter is widely known for its superior plotting speed when compared to the chia client built-in plotting engine. There is a newer version that supports portable plots - that's the plot type you need to create if you want to jump into our pool http://ecochia.io
 
 This document will cover some basics and the installation of the chia-plotter, as well as an example on usage and additional information where available.
 
@@ -15,7 +15,7 @@ You can find additional information at the plotter repo: https://github.com/madM
 # Installation
 
 ## Create a user for plotting (Optional)
-If you haven't already, create a user for your plotting needs, we strongly recommend creating a fresh user for tools that have to do with your crypto projects. We will create a user identified by 'plotter'. If your machine is reachable by an public IP, you might want to block this user from directly logging in.
+If you haven't already, create a user for your plotting needs. We strongly recommend creating a fresh user for tools that have to do with your crypto projects. We will create a user identified by 'plotter'. If your machine is reachable by a public IP, you might want to block this user from directly logging in.
 
 ``` bash 
 sudo adduser plotter $ sudo usermod -L plotter    
@@ -54,7 +54,7 @@ git submodule update --init
 ./make_devel.sh
 ```
 
-This command will produce a lot of output while compiling. In the end, you should get a message indicating the compile was successful:
+This command will produce a lot of output while compiling. In the end, you should get a message indicating the compilation was successful:
 
 
 ```
@@ -78,7 +78,7 @@ If you can see the following line in the output, you have successfully built the
 -c, --contract arg   Pool Contract Address (64 chars)
 ```
 
-# Getting your keys sorted and jumping in the pool
+# Getting your keys sorted and jumping in the EcoChia pool
 With the binary in place, it is time to check for the data required to create plots that fit your chia keys. To get those keys, execute the following commands (you can choose any region you want to connect - find all available here https://ecochia.io):
 
 ``` bash
