@@ -6,7 +6,7 @@ This document will cover some basics and the installation of the chia-plotter, a
 You can find additional information at the plotter repo: https://github.com/madMAx43v3r/chia-plotter/
 
 # Prerequisites
-- A linux machine - this example uses Ubuntu Server 20.04 LTS
+- A Linux machine - this example uses Ubuntu Server 20.04 LTS
 - Necessary access rights to install required packages, create users, set access rights ...
 - About 20 minutes of time
 - A working installation of the chia client, up and synced (see https://www.chia.net/). Binding to the pool will not work if the wallet is not synced.
@@ -14,7 +14,7 @@ You can find additional information at the plotter repo: https://github.com/madM
 
 # Installation
 
-## Create user for plotting (Optional)
+## Create a user for plotting (Optional)
 If you haven't already, create a user for your plotting needs, we strongly recommend creating a fresh user for tools that have to do with your crypto projects. We will create a user identified by 'plotter'. If your machine is reachable by an public IP, you might want to block this user from directly logging in.
 
 `` bash
@@ -79,19 +79,19 @@ If you can see the following line in the output, you have successfully built the
 ```
 
 # Getting your keys sorted and jumping in the pool
-With the binary in place, it is time to check for the data required to create plots that fit your chia keys. To get those keys, execute the following commands (you can choose any region yuou want to connec - find all available here https://ecochia.io):
+With the binary in place, it is time to check for the data required to create plots that fit your chia keys. To get those keys, execute the following commands (you can choose any region you want to connect - find all available here https://ecochia.io):
 
 ``` bash
 chia plotnft create -u https://europe.ecochia.io -s pool
 ```
 
-It can take a little while until the transaction is confirmed. Once it is, execute:
+It can take a little while until the transaction is confirmed. Once it is, executes:
 
 ``` bash
 chia plotnft show
 ```
 
-Find the P2 singletom address (pool contract address) and save it for later - it should look something like this:
+Find the P2 singleton address (pool contract address) and save it for later - it should look something like this:
 ```
 P2 singleton address (pool contract address for plotting): xch1[...]err
 ```
@@ -138,7 +138,7 @@ For the plotting command, the following flags and paths have to specified:
 | tmpdir | First temporary directory |
 |tmpdir2  | Second temporary directory |
 | finaldir| Path to copy the final plot to |
-| -c | The pool contract address (P2 singletom) |
+| -c | The pool contract address (P2 singleton) |
 | -f | The farmer public key |
 
 	
@@ -150,4 +150,4 @@ cd /home/plotter/chia-plotter/build
 
 **Note:** The keys in the above example have been shortened!
 
-The plotting should be in progress now. Depending on your setup, this may take from 30 minutes to several hours or even longer (when plotting on HDDs). Be patient until the process is done and the plot has been moved to it's final destination. Once it is done, your chia client will show the plot in the GUI, in your pool overview.
+The plotting should be in progress now. Depending on your setup, this may take from 30 minutes to several hours or even longer (when plotting on HDDs). Be patient until the process is done and the plot has been moved to its final destination. Once it is done, your chia client will show the plot in the GUI, in your pool overview.
