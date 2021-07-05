@@ -48,7 +48,7 @@ You can find your wallet address in GUI in Wallet section or in CLI by typing `c
 
 # Plot new plots for pool
 
-At this point, you can switch to GUI if you prefer. It would be much easier to create plots without any issue using GUI rather than using CLI.
+At this point, we suggest to install and run GUI because it will minimize errors and simply more useful. It would be much easier to create plots without any issue using GUI rather than using CLI.
 
 ## How to create plots using GUI
 
@@ -61,6 +61,8 @@ sh install-gui.sh
 cd chia-blockchain-gui
 npm run electron &
 ```
+
+How to create portable plots and connect to pool: [GUI Step-by-step guide](https://github.com/ecochia/ecochia-wiki/wiki/How-to-create-portable-Plots-and-Connect-to-Pool-%5BGUI%5D).
 
 ## How to create plots using CLI
  
