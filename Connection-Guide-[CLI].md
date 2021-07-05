@@ -1,4 +1,4 @@
-This Guide is for advanced users who are not afraid of Terminal. It was tested on UNIX systems like Ubuntu, CentOS, MacOS (Intel), etc. 
+In this guide you will find instructions on how to install Chia blockchain from scratch, how to create plotnft and how to create portable plots to join Ecochia pool. This Guide is for advanced users who are not afraid of Terminal. It was tested on UNIX systems like Ubuntu, CentOS, MacOS (Intel), etc. 
 
 # Installation
 
