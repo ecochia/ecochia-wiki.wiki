@@ -10,11 +10,17 @@ ps aux | grep chia
 
 ## 2. Загрузите новый исходный код Chia Node и установите его.
 ``` sh
-git clone https://github.com/Chia-Network/chia-blockchain.git
+git clone https://github.com/Chia-Network/chia-blockchain.git -b pools.testnet9 --recurse-submodules
 cd chia-blockchain
 sh install.sh
 . ./activate
+```
+
+### Переключитесь на Mainnet
+``` bash
+export CHIA_ROOT=~/.chia/mainnet
 chia init
+chia configure --testnet false
 ```
 
 ## 3. Запустите ноду и дождитесь синхронизации. Если вы запускаете mainnet в первый раз, это может занять некоторое время.
