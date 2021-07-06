@@ -2,7 +2,7 @@
 
 Инструкция проверена на UNIX машинах: Ubuntu, CentOS, MacOS (Intel) и др. Все команды вбиваются в Terminal.
 
-## 1. Убедитесь, что все предыдущие chia daemons остановлены.
+## 1. Если вы запускали раньше Chia, убедитесь, что все предыдущие Chia daemons остановлены.
 Вы можете сделать это с помощью команды:
 ``` sh
 ps aux | grep chia
@@ -10,20 +10,14 @@ ps aux | grep chia
 
 ## 2. Загрузите новый исходный код Chia Node и установите его.
 ``` sh
-git clone https://github.com/Chia-Network/chia-blockchain.git -b pools.testnet9 --recurse-submodules
+git clone https://github.com/Chia-Network/chia-blockchain.git
 cd chia-blockchain
 sh install.sh
 . ./activate
-```
-
-## 3. Переключитесь на Mainnet.
-``` sh
-export CHIA_ROOT=~/.chia/mainnet
 chia init
-chia configure --testnet false
 ```
 
-## 4. Запустите ноду и дождитесь синхронизации. Если вы запускаете mainnet в первый раз, это может занять некоторое время.
+## 3. Запустите ноду и дождитесь синхронизации. Если вы запускаете mainnet в первый раз, это может занять некоторое время.
 ``` sh
 chia start farmer -r
 ```
@@ -44,27 +38,27 @@ npm run electron &
 
 # Создать Portable Plots, Plotnft и подключиться к пулу [CLI]
 
-## 5. Plotnft
+## 4. Plotnft
 
 Чтобы подключаться к пулу, нужно создать контракт, который называется **plotnft**. Для этого, необходимо иметь немного монеток Chia на балансе. Бесплатно получить монетки можно на вебсайте https://faucet.chia.net. Узнать свой wallet address через CLI можно командой `chia keys show` и через GUI в разделе Wallet.
 
-## 6. Создать plotnft
+## 5. Создать plotnft
 После того, как у вас будет немного монет на кошельке - создайте plotnft с URL нашего пула. Если вы из СНГ, подключитесь к ближайшему серверу по адресу https://cis.ecochia.io. Если нет - выберете ближайший к вам регион на сайте https://ecochia.io по кнопке Connect.
 ``` sh
 chia plotnft create -u https://cis.ecochia.io -s pool
 ```
 
-## 7. Проверьте ваш `plotnft` и найдите `pool contract address`
+## 6. Проверьте ваш `plotnft` и найдите `pool contract address`
 ``` sh
 chia plotnft show
 ```
 
-## 8. Создайте плоты, как и раньше, но теперь добавьте опцию -c
+## 7. Создайте плоты, как и раньше, но теперь добавьте опцию -c
 ``` sh
 chia plots create -c <pool_contract_address> .... < тут ваши параметры, как вы плотили через CLI >
 ```
 
-## 9. Перейдите на https://ecochia.io 
+## 8. Перейдите на https://ecochia.io 
 - Присоединитесь к к сообществу из 14 тысяч человек
 - Подключитесь к консоли пула и chia explorer 
 - Скачайте Android приложение для получения уведомлений о доходах и курсе XCH - https://download.ecochia.io/app.
