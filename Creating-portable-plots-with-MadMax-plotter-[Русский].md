@@ -136,7 +136,7 @@ sudo mount -t tmpfs -o rw,size=110G tmpfs /mnt/ramdisk
 | tmpdir | Первый временный каталог |
 |tmpdir2  | Второй временный каталог |
 | finaldir| Путь для копирования финального плота в |
-| -c | Зool contract address (P2 singleton) |
+| -c | Pool contract address (P2 singleton) |
 | -f | Farmer public key |
 
 	
