@@ -8,6 +8,16 @@ https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL
 Read official docs 
 https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide
 
+Use a pool URL from the region closest to you:
+| Region  | Pool URL |
+| ------------- | ------------- |
+| CIS  | https://cis.ecochia.io  |
+| North America  | https://northamerica.ecochia.io  |
+| Latin America  | https://latam.ecochia.io  |
+| Europe  | https://europe.ecochia.io  |
+| Asia  | https://asia.ecochia.io  |
+
+
 # Plotting using MadMax
 
 - [English](https://github.com/ecochia/ecochia-wiki/wiki/Creating-portable-plots-with-MadMax-plotter)
