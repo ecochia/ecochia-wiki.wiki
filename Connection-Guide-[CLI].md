@@ -13,7 +13,7 @@ If there is any chia service (node, wallet, daemon or farmer), you can kill the 
 
 2. Download the new Chia Node source code and install it
 ``` sh
-git clone https://github.com/Chia-Network/chia-blockchain.git -b pools.testnet9 --recurse-submodules
+git clone https://github.com/Chia-Network/chia-blockchain.git --recurse-submodules
 cd chia-blockchain
 sh install.sh
 ```
@@ -24,11 +24,7 @@ If you want to update your Chia node, you need to reinstall it again. Simply run
 # Launching local Node, Wallet and Farmer
 ``` sh
 . ./activate
-
-# Switch to Mainnet 
-export CHIA_ROOT=~/.chia/mainnet
 chia init
-chia configure --testnet false
 
 # Run node and wait for sync
 # If you run mainnet for the first time it might take a while
