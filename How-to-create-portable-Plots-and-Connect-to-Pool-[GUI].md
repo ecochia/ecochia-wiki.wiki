@@ -1,6 +1,6 @@
-This tutorial is for those who successfully installed and run the latest version of [Chia blockchain](https://github.com/ecochia/ecochia-wiki/wiki/Connection-Guide). Please make sure you've installed everything, otherwise, some steps might fail for you.
+This tutorial is for those who successfully installed and run the latest version of [Chia blockchain](https://github.com/ecochia/ecochia-wiki). Please make sure you've installed everything, otherwise, some steps might fail for you.
 
-Before the official release by Chia devs, you can install the latest version of Chia blockchain [using CLI](https://github.com/ecochia/ecochia-wiki/wiki/Connection-Guide) or [by installing .exe](https://github.com/ecochia/ecochia-wiki/releases/tag/1.1.784) (for Windows only).
+Before the official release by Chia devs, you can install the latest version of Chia blockchain [using CLI](https://github.com/ecochia/ecochia-wiki) or [by installing .exe](https://github.com/ecochia/ecochia-wiki) (for Windows only).
 
 # Instruction
 
@@ -33,5 +33,5 @@ When creating, you must select the newly added PlotNFT
 
 ![Instruction how to login to dashboard](https://user-images.githubusercontent.com/55061526/124357043-1be62b00-dc22-11eb-87eb-7b698edb798d.png)
 
-## 4. To track income and XCH price, download our mobile app - [download.ecochia.io](download.ecochia.io) (currently only available on Android)
+## 4. To track income and XCH price, download our mobile app - [download.ecochia.io](https://download.ecochia.io) (currently only available on Android)
 
