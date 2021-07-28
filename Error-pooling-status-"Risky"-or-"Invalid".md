@@ -1,6 +1,6 @@
 If you see pooling status "Risky" or "Invalid" on our [website](https://ecochia.io), you can try the solution below.
 
-# Check the following:
+### Check the following:
 
 * Is your computer’s time synced? 
 
